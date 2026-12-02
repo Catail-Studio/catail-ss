@@ -14,7 +14,7 @@ Ekran görüntülerini, kopyaladığın metinleri ve PDF, DOCX gibi dosyaları s
 
 Arayüz 16 dilde: Türkçe, English, Deutsch, Français, Español, Italiano, Português, Nederlands, Polski, Русский, Українська, العربية, 日本語, 简体中文, 한국어, Bahasa Indonesia.
 
-Tüm veriler yereldir, telemetri yoktur.
+Tüm veriler bilgisayarında kalır.
 
 ## Kurulum
 
